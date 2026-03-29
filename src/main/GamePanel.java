@@ -34,10 +34,7 @@ int FPS = 60;
 KeyHandler keyH = new KeyHandler(); // instantiated key
 Thread gameThread; // something you can start and stop, once it starts it will keep your program running useful like animation
 Player player = new Player(this,keyH); 
-// player position
-int playerX = 100;
-int playerY = 100;
-int playerSpeed = 4;
+
 
 public GamePanel(){
     this.setPreferredSize(new Dimension(screenWidth, screenHeight));
