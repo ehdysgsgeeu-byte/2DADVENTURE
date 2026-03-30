@@ -1,4 +1,4 @@
-package res.tiles;
+package tile;
 
 public class tile {
 
