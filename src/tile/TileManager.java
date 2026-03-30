@@ -1,5 +1,26 @@
 package tile;
 
+import javax.imageio.ImageIO;
+import main.GamePanel;
+
 public class TileManager {
 
+        GamePanel gp;
+        Tile[] tile;
+
+        public TileManager(GamePanel gp) {
+            this.gp = gp;
+            tile = new Tile[10];
+            getTileImage();
+        }
+
+        public void getTileImage() {
+            try {
+                tile[0] = new Tile();
+                tile[0].image = ImageIO.read(getClass().getResourceAsStream("")); // end in 4:53 part 5
+                
+            } catch (Exception e) {
+            e.printStackTrace();
+            }
+        }
 }
