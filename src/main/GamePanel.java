@@ -22,12 +22,12 @@ public final int tileSize = originalTileSize * scale; // 48 x 48 will display ga
 
 // how many tiles will display total screen size
 
-final int maxScreenCol = 16; // total Column size
-final int maxScreenRow = 12; //total row size
+public final int maxScreenCol = 16; // total Column size
+public final int maxScreenRow = 12; //total row size
 
 // total game screen size:
-final int screenWidth = tileSize * maxScreenCol; //48 x 16 768
-final int screenHeight = tileSize * maxScreenRow;// 48 x 12 576
+public final int screenWidth = tileSize * maxScreenCol; //48 x 16 768
+public final int screenHeight = tileSize * maxScreenRow;// 48 x 12 576
 
 // FPS
 int FPS = 60;
