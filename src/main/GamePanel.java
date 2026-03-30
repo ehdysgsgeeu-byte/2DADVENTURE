@@ -7,6 +7,7 @@ import java.awt.Dimension;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
 import javax.swing.JPanel;
+import tile.TileManager;
 
 
 // The game panel
@@ -30,6 +31,8 @@ final int screenHeight = tileSize * maxScreenRow;// 48 x 12 576
 
 // FPS
 int FPS = 60;
+
+TileManager tileM = new TileManager(this);
 
 KeyHandler keyH = new KeyHandler(); // instantiated key
 Thread gameThread; // something you can start and stop, once it starts it will keep your program running useful like animation
@@ -89,6 +92,7 @@ if (timer >= 1000000000) {
 
         Graphics2D g2  = (Graphics2D)g;
 
+        tileM.draw(g2);
        player.draw(g2);
 
         g2.dispose(); // saves memory
