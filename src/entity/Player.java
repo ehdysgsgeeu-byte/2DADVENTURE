@@ -1,6 +1,7 @@
 package entity;
 
 import java.awt.Graphics2D;
+import java.awt.Rectangle;
 import java.awt.image.BufferedImage;
 import javax.imageio.ImageIO;
 import main.GamePanel;
@@ -14,12 +15,20 @@ public class Player extends Entity {
     public final int screenX;
     public final int screenY;
 
+    
+
     public Player(GamePanel gp, KeyHandler keyH) {
         this.gp = gp;
         this.keyH = keyH;
 
         screenX = gp.screenWidth/2 -(gp.tileSize/2);// centers the player character model
         screenY = gp.screenHeight/2 -(gp.tileSize/2); // centers the player character model
+
+        solidArea = new Rectangle();
+        solidArea.x = 8;
+        solidArea.y = 16;
+        solidArea.width = 32;
+        solidArea.height = 32;
 
         setDefaultValues();
         getPlayerImage();
