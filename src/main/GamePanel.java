@@ -28,7 +28,11 @@ public final int maxScreenRow = 12; //total row size
 // total game screen size:
 public final int screenWidth = tileSize * maxScreenCol; //48 x 16 768
 public final int screenHeight = tileSize * maxScreenRow;// 48 x 12 576
-
+// settings for world
+public final int maxWorldCol = 50;
+public final int maxWorldRow = 50;
+public final int worldWidth = tileSize * maxWorldCol;
+public final int worldHeight = tileSize * maxWorldRow;
 // FPS
 int FPS = 60;
 
@@ -36,7 +40,7 @@ TileManager tileM = new TileManager(this);
 
 KeyHandler keyH = new KeyHandler(); // instantiated key
 Thread gameThread; // something you can start and stop, once it starts it will keep your program running useful like animation
-Player player = new Player(this,keyH); 
+public Player player = new Player(this,keyH); 
 
 
 public GamePanel(){
