@@ -40,6 +40,7 @@ TileManager tileM = new TileManager(this);
 
 KeyHandler keyH = new KeyHandler(); // instantiated key
 Thread gameThread; // something you can start and stop, once it starts it will keep your program running useful like animation
+public CollisionChecker cChecker = new CollisionChecker(this);
 public Player player = new Player(this,keyH); 
 
 
