@@ -20,6 +20,11 @@ public class CollisionChecker {
     int entityBottomRow = entityBottomWorldY/gp.tileSize;
 
     int tileNum1, tileNum2;
+    if(entityLeftCol < 0 || entityRightCol >= gp.maxWorldCol ||
+   entityTopRow < 0 || entityBottomRow >= gp.maxWorldRow) {
+    entity.collisionOn = true;
+    return;
+}
 
     switch(entity.direction) {
         case "up":

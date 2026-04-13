@@ -8,7 +8,7 @@ import java.io.InputStreamReader;
 import javax.imageio.ImageIO;
 import main.GamePanel;
 
-public class TileManager {
+public final class TileManager {
 
         GamePanel gp;
         public Tile[] tile;
@@ -22,6 +22,7 @@ public class TileManager {
             loadMap("/res/maps/world01.txt");
         }
 
+        @SuppressWarnings("CallToPrintStackTrace")
         public void getTileImage() {
             try {
                 tile[0] = new Tile();
@@ -44,10 +45,11 @@ public class TileManager {
                 
                 tile[5] = new Tile();
                 tile[5].image = ImageIO.read(getClass().getResourceAsStream("/res/tiles/sand_00.png")); 
-            } catch (Exception e) {
+            } catch (IOException e) {
             e.printStackTrace();
             }
         }
+        @SuppressWarnings("ConvertToTryWithResources")
         public void loadMap(String filePath) {
             try {
                 InputStream  is = getClass().getResourceAsStream(filePath);

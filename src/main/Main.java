@@ -5,13 +5,13 @@ import javax.swing.JFrame;
 // the MAIN CLASS is where all issue pointers go
 public class Main {
     // general rule 2D games will continually run and paint as the program goes on
-    // it wont stop unless you close the game 
+    // it wont stop unless you close the game
 
     public static void main(String[] args) {
         JFrame window = new JFrame();
         window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         window.setResizable(false);
-        window.setTitle("PROJECT UTOPIA");
+        window.setTitle("Room OF Questions");
 
         window.setLocationRelativeTo(null);
 

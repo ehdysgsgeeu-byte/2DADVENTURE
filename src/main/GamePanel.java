@@ -45,6 +45,7 @@ public Player player = new Player(this,keyH);
 
 
 public GamePanel(){
+    System.setProperty("sun.java2d.opengl", "true");
     this.setPreferredSize(new Dimension(screenWidth, screenHeight));
     this.setBackground(Color.black);
     this.setDoubleBuffered(true);
