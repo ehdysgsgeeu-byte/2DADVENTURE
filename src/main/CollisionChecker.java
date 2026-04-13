@@ -20,7 +20,7 @@ public class CollisionChecker {
     int entityBottomRow = entityBottomWorldY/gp.tileSize;
 
     int tileNum1, tileNum2;
-    if(entityLeftCol < 0 || entityRightCol >= gp.maxWorldCol ||
+    if(entityLeftCol < 0 || entityRightCol >= gp.maxWorldCol || // prevents boundary escape
    entityTopRow < 0 || entityBottomRow >= gp.maxWorldRow) {
     entity.collisionOn = true;
     return;
@@ -59,8 +59,8 @@ public class CollisionChecker {
     tileNum2 = gp.tileM.mapTileNum[entityRightCol][entityBottomRow];
     if(gp.tileM.tile[tileNum1].collision || gp.tileM.tile[tileNum2].collision) {
         entity.collisionOn = true;
-    }
+            }
                     break;
-    }
+        }
     }
 } 
