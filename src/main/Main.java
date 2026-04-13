@@ -21,7 +21,8 @@ public class Main {
         window.pack(); // lets you see it
 
         game_Panel.requestFocusInWindow();
-
+        
+        game_Panel.setupGame();
         game_Panel.startGameThread();
         window.setVisible(true);
     }

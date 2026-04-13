@@ -7,6 +7,7 @@ import java.awt.Dimension;
 import java.awt.Graphics;
 import java.awt.Graphics2D;
 import javax.swing.JPanel;
+import object.SuperObject;
 import tile.TileManager;
 
 
@@ -41,8 +42,9 @@ TileManager tileM = new TileManager(this);
 KeyHandler keyH = new KeyHandler(); // instantiated key
 Thread gameThread; // something you can start and stop, once it starts it will keep your program running useful like animation
 public CollisionChecker cChecker = new CollisionChecker(this);
+public AssetSetter aSetter = new AssetSetter(this);
 public Player player = new Player(this,keyH); 
-
+public SuperObject obj[] = new SuperObject[10];
 
 public GamePanel(){
     System.setProperty("sun.java2d.opengl", "true"); // stops black flickers during gameplay.... hope
@@ -53,6 +55,10 @@ public GamePanel(){
     this.setFocusable(true);
 }
 
+public void setupGame () {
+    aSetter.setObject();
+
+}
 public void startGameThread() {
     gameThread = new Thread(this); // passes all that is the within the gamepanel
     gameThread.start(); // automatic call to run result
@@ -97,8 +103,15 @@ if (timer >= 1000000000) {
         super.paintComponent(g);
 
         Graphics2D g2  = (Graphics2D)g;
-
+        // tile
         tileM.draw(g2);
+        // object
+        for (int i = 0; i <obj.length; i++) {
+            if(obj[i] != null) {
+                obj[i].draw(g2, this);
+            }
+        }
+        // player
        player.draw(g2);
 
         g2.dispose(); // saves memory
