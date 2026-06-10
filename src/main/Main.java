@@ -11,7 +11,7 @@ public class Main {
         JFrame window = new JFrame();
         window.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         window.setResizable(false);
-        window.setTitle("Room OF Questions");
+        window.setTitle("Project Island 0.0.0.1");
 
         window.setLocationRelativeTo(null);
 

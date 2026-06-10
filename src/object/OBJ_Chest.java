@@ -5,12 +5,13 @@ import javax.imageio.ImageIO;
 
 public class OBJ_Chest extends SuperObject {
 
+    @SuppressWarnings("CallToPrintStackTrace")
     public OBJ_Chest() {
         name = "Chest";
         try {
             image = ImageIO.read(getClass().getResourceAsStream("/res/objects/storageBox.png"));
         } catch (IOException e) {
-            e.printStackTrace(); // 18:30 object item placement rysnow
+            e.printStackTrace(); 
         }
     }
 }

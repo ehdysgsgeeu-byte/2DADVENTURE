@@ -13,6 +13,7 @@ public final class TileManager {
         GamePanel gp;
         public Tile[] tile;
         public int[][] mapTileNum;
+        
 
         public TileManager(GamePanel gp) {
             this.gp = gp;
@@ -77,7 +78,7 @@ public final class TileManager {
                 }
                 br.close();
 
-            } catch (IOException | NumberFormatException e) { // check part 6 collision detection 00:00 Ryisnow
+            } catch (IOException | NumberFormatException e) { 
 
             }
         }
